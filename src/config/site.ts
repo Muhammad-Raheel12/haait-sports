@@ -21,7 +21,7 @@ export const site = {
   foundingYear: 2021,
 
   contact: {
-    email: "haafitsports@gmail.com",
+    email: "sales@haafitsports.com",
     /** International format, used for tel: links. */
     phone: "+92 309 7616497",
     /** Digits only with country code, used for the WhatsApp link. */
