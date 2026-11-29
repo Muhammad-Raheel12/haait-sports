@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Logo from "./Logo";
+import SocialIcon from "./SocialIcon";
 import { site } from "@/config/site";
 import { products } from "@/data/products";
 
@@ -13,6 +14,8 @@ const company = [
   { href: "/contact/", label: "Contact" },
 ];
 
+const labels: Record<string, string> = { facebook: "Facebook", instagram: "Instagram", linkedin: "LinkedIn", youtube: "YouTube" };
+
 export default function Footer() {
   const socials = Object.entries(site.social).filter(([, url]) => url);
   return (
@@ -22,9 +25,20 @@ export default function Footer() {
           <Logo full />
           <p className="mt-4 max-w-xs">{site.tagline} in {site.address.city}, since {site.foundingYear}.</p>
           {socials.length > 0 && (
-            <ul className="mt-5 flex flex-wrap gap-4">
+            <ul className="mt-5 flex flex-wrap gap-3">
               {socials.map(([name, url]) => (
-                <li key={name}><a href={url} rel="noopener" className="capitalize hover:text-pylon">{name}</a></li>
+                <li key={name}>
+                  <a
+                    href={url}
+                    target="_blank"
+                    rel="noopener"
+                    aria-label={`${site.name} on ${labels[name] ?? name}`}
+                    title={labels[name] ?? name}
+                    className="flex h-10 w-10 items-center justify-center rounded-full border border-white/20 transition-colors hover:border-pylon hover:text-pylon"
+                  >
+                    <SocialIcon name={name} />
+                  </a>
+                </li>
               ))}
             </ul>
           )}
