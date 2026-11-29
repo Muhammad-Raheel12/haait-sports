@@ -1,0 +1,15 @@
+// Cloudflare Workers deploy config. The site is a static export, so the Worker only
+// serves the files `npm run build` writes to /out; there is no server code.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Must match the project name in the Cloudflare dashboard.
+  "name": "haait-sports",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./out",
+    // /about serves /about/index.html and redirects to /about/ (matches trailingSlash: true).
+    "html_handling": "auto-trailing-slash",
+    // Unknown URLs get the site's 404 page with a real 404 status.
+    "not_found_handling": "404-page"
+  }
+}
