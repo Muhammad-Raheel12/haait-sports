@@ -3,7 +3,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   // Must match the project name in the Cloudflare dashboard.
-  "name": "haait-sports",
+  "name": "haafitsports",
   "compatibility_date": "2026-11-01",
   "assets": {
     "directory": "./out",
