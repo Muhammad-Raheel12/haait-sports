@@ -13,7 +13,7 @@
   "dependencies": {
     "@fontsource-variable/big-shoulders": "5.2.6",
     "@fontsource-variable/public-sans": "5.2.7",
-    "next": "16.4.3",
+    "next": "^16.4.6",
     "react": "19.2.9",
     "react-dom": "19.2.9"
   },
