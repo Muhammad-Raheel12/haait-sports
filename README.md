@@ -35,7 +35,8 @@ npm start          # preview the built /out folder
 ## 3. Deploy
 
 Upload the contents of `/out` to any static host:
-- **Vercel / Netlify / Cloudflare Pages**: connect the repo, build command `npm run build`, output directory `out`.
+- **Cloudflare Pages** (used for haafitsports.com, whose domain is registered on Cloudflare): connect the GitHub repo, build command `npm run build`, output directory `out`, environment variable `NODE_VERSION=24`. Add custom domains `haafitsports.com` and `www.haafitsports.com`, then add a redirect rule sending `www.haafitsports.com/*` to `https://haafitsports.com/$1` (301), so only one address is indexed.
+- **Vercel / Netlify**: same build command and output directory.
 - **cPanel / shared hosting**: run `npm run build` locally and upload the contents of `out/` to `public_html/`.
 
 ## 4. SEO checklist after launch
