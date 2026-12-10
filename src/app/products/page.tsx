@@ -70,7 +70,7 @@ export default function ProductsPage() {
           <div className="mt-16 max-w-prose rounded-2xl bg-white p-8 ring-1 ring-line">
             <h2 className="text-[2rem]">Don’t see your sport?</h2>
             <p className="mt-4 text-navy/80">
-              We also produce lacrosse, cheerleading, wrestling, netball and cycling uniforms, plus training wear and fan merchandise.
+              We also produce cheerleading, wrestling, netball and cycling uniforms, plus training wear and fan merchandise.
               If it’s a cut-and-sew sports garment, we can most likely make it. Send us a reference photo and we’ll quote it.
             </p>
           </div>
