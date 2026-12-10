@@ -344,6 +344,159 @@ export const products: Product[] = [
     ],
   },
   {
+    slug: "7v7-uniforms",
+    name: "7v7 Football Uniforms",
+    short: "7v7 football",
+    metaTitle: "Custom 7v7 Football Uniforms Manufacturer",
+    metaDescription:
+      "Custom 7v7 football uniforms made to order: sleeveless hooded jerseys and matching compression shorts, sublimated in your colors. Low MOQ, worldwide shipping.",
+    keywords: [
+      "custom 7v7 uniforms",
+      "7v7 football jerseys",
+      "sleeveless hooded jerseys",
+      "7v7 compression shorts",
+      "flag football uniforms",
+    ],
+    summary: "Sleeveless hooded jerseys and compression shorts for 7v7 leagues.",
+    intro: [
+      "7v7 is football without pads, so the uniform is built for speed instead of protection. Our 7v7 sets pair a sleeveless hooded jersey with fitted compression shorts, the look that has become standard on the 7v7 tournament circuit.",
+      "Travel teams, academies, high school programs and 7v7 brands order full sets from us, with the team name, player numbers and logos sublimated into the fabric so nothing peels between tournament weekends.",
+    ],
+    includes: [
+      "Sleeveless hooded jerseys with a contrasting hood lining",
+      "Matching compression shorts with leg numbers",
+      "Front team name and back player name in every design",
+      "Coach and staff tops in the same design on request",
+    ],
+    fabrics: [
+      { name: "Lightweight performance knit", detail: "Quick-dry fabric that stays light in summer tournaments." },
+      { name: "Four-way stretch compression", detail: "Shorts that hold their shape through cuts and sprints." },
+    ],
+    decoration: ["Full sublimation", "Heat-transfer names and numbers", "Silicone badges"],
+    features: [
+      { title: "Unlimited colors", detail: "Gradients, sashes and patterns are printed at no extra cost per color." },
+      { title: "Matching hood lining", detail: "The inside of the hood can carry a second team color." },
+      { title: "Player personalization", detail: "Names and numbers included, packed per player from your roster." },
+    ],
+    specs: [
+      { label: "Sizes", value: "Youth XS – Adult 4XL" },
+      { label: "Set", value: "Hooded sleeveless jersey and compression shorts" },
+      { label: "Decoration", value: "Full sublimation" },
+      { label: "Branding", value: "Your logo on labels, tags and packaging" },
+    ],
+    faqs: [
+      {
+        q: "Can we order the jerseys without hoods?",
+        a: "Yes. Any of our 7v7 designs can be made as a standard sleeveless jersey without the hood, in the same colors.",
+      },
+      {
+        q: "Do you make 7v7 uniforms for flag football?",
+        a: "Yes. The same sets work for flag football teams. Tell us your league’s rules on numbers and colors when you request a quote.",
+      },
+    ],
+  },
+  {
+    slug: "lacrosse-uniforms",
+    name: "Lacrosse Uniforms",
+    short: "Lacrosse",
+    metaTitle: "Custom Lacrosse Uniforms & Jerseys Manufacturer",
+    metaDescription:
+      "Custom lacrosse uniforms made to order: sublimated sleeveless jerseys and matching shorts for clubs, schools and travel teams. Low MOQ, ships worldwide.",
+    keywords: [
+      "custom lacrosse uniforms",
+      "lacrosse jersey manufacturer",
+      "sublimated lacrosse jerseys",
+      "lacrosse shorts manufacturer",
+    ],
+    summary: "Sleeveless jerseys and matching shorts for clubs and schools.",
+    intro: [
+      "Lacrosse jerseys are cut loose and sleeveless so they sit over shoulder pads and leave the arms free for stick work. We make them in a breathable sublimated knit with matching shorts in the same design.",
+      "Club programs, high schools, colleges and travel teams order complete sets from us, with names, numbers and logos dyed into the fabric so they stay sharp through a full season of games and washing.",
+    ],
+    includes: [
+      "Sleeveless V-neck game jerseys",
+      "Matching shorts with drawcord waist",
+      "Home and away colorways from the same pattern",
+      "Player names and numbers on every piece",
+    ],
+    fabrics: [
+      { name: "Breathable mesh knit", detail: "Airflow for hot spring games and tournaments." },
+      { name: "Micro-interlock", detail: "Smooth face for the sharpest sublimated graphics." },
+    ],
+    decoration: ["Full sublimation", "Tackle twill numbers", "Heat-transfer names and numbers"],
+    features: [
+      { title: "Cut for pads", detail: "Loose sleeveless fit that sits over shoulder pads." },
+      { title: "Unlimited design", detail: "Stripes, sashes and fades printed at no extra cost per color." },
+      { title: "Matching shorts", detail: "Shorts printed in the same run so colors match exactly." },
+    ],
+    specs: [
+      { label: "Sizes", value: "Youth XS – Adult 4XL" },
+      { label: "Fits", value: "Men’s, women’s and youth cuts" },
+      { label: "Decoration", value: "Sublimation, twill, heat transfer" },
+    ],
+    faqs: [
+      {
+        q: "Can we order home and away jerseys in the same design?",
+        a: "Yes. Any design can be printed in two colorways, usually a dark home jersey and a light away jersey, in the same production run.",
+      },
+      {
+        q: "Can the numbers be large enough for league rules?",
+        a: "Yes. Front and back number sizes are set to your league’s requirements before your sample is made.",
+      },
+    ],
+  },
+  {
+    slug: "cricket-uniforms",
+    name: "Cricket Uniforms",
+    short: "Cricket",
+    metaTitle: "Custom Cricket Uniforms & Kits Manufacturer",
+    metaDescription:
+      "Custom cricket uniforms made to order: sublimated polo shirts and matching trousers for T20 and club cricket, plus classic whites. Low MOQ, worldwide shipping.",
+    keywords: [
+      "custom cricket uniforms",
+      "cricket kit manufacturer",
+      "sublimated cricket shirts",
+      "cricket trousers manufacturer",
+      "cricket whites",
+    ],
+    summary: "Colored T20 kits and classic whites, shirt and trousers.",
+    intro: [
+      "Sialkot has supplied cricket gear to the world for generations, and cricket clothing is part of that. Our kits pair a polo-collar shirt with full-length trousers, cut for bowling, batting and diving in the field.",
+      "Clubs, leagues, schools and corporate teams order colored kits for T20 and one-day cricket, and classic whites for longer formats. Every kit is sublimated, so team names, sponsors and player numbers never crack or peel.",
+    ],
+    includes: [
+      "Short-sleeve polo-collar shirts",
+      "Full-length trousers with drawcord waist",
+      "Classic whites for longer formats",
+      "Player names and numbers on the back",
+    ],
+    fabrics: [
+      { name: "Lightweight micro-mesh", detail: "Breathable for long days in hot weather." },
+      { name: "Stretch woven trousers", detail: "Room to move for bowling and fielding." },
+    ],
+    decoration: ["Full sublimation", "Embroidered crests", "Heat-transfer names and numbers"],
+    features: [
+      { title: "Sponsor ready", detail: "Sponsor logos printed anywhere on the shirt at no extra cost." },
+      { title: "Matching trousers", detail: "Trousers printed in the same run, with the design carried down the legs." },
+      { title: "Player personalization", detail: "Names and numbers included, sorted and packed per player." },
+    ],
+    specs: [
+      { label: "Sizes", value: "Youth XS – Adult 5XL" },
+      { label: "Set", value: "Polo shirt and full-length trousers" },
+      { label: "Decoration", value: "Sublimation, embroidery" },
+    ],
+    faqs: [
+      {
+        q: "Do you make cricket whites?",
+        a: "Yes. We make classic white shirts and trousers, with colored piping and collar trim in your club colors if you want them.",
+      },
+      {
+        q: "Can we add sponsor logos to the kit?",
+        a: "Yes. Sponsor logos can be sublimated on the chest, sleeves, back and trousers at no extra cost.",
+      },
+    ],
+  },
+  {
     slug: "team-warm-ups-tracksuits",
     name: "Team Warm-Ups & Tracksuits",
     short: "Warm-ups & tracksuits",

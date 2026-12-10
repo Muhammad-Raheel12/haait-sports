@@ -200,7 +200,8 @@ export default function HomePage() {
             </h1>
             <p className="mt-7 max-w-xl text-lg text-white/80">
               {site.name} manufactures custom American football, soccer,
-              baseball, basketball, ice hockey and volleyball uniforms for
+              baseball, basketball, ice hockey, volleyball, 7v7, lacrosse and
+              cricket uniforms for
               dealers, sportswear brands and clubs in{" "}
               {site.ordering.markets.slice(0, 4).join(", ")} and beyond.
             </p>

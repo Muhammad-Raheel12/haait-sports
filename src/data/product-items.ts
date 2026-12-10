@@ -1056,6 +1056,522 @@ export const productItems: Record<string, ProductItem[]> = {
       ],
     },
   ],
+  "7v7-uniforms": [
+    {
+      slug: "navy-gold-bolt-7v7-set",
+      name: "Navy & Gold Bolt 7v7 Set",
+      detail: "Navy hooded jersey with gold lightning side panels.",
+      metaDescription:
+        "Custom Navy & Gold Bolt 7v7 Set: sleeveless hooded navy jersey with gold lightning side panels and matching compression shorts. Sublimated, MOQ 10 sets.",
+      description: [
+        "The Navy & Gold Bolt 7v7 Set runs jagged gold lightning panels down both sides of a navy sleeveless hooded jersey. The hood is lined in gold, and white numbers outlined in gold keep the front easy to read from the sideline. It is a strong primary look for 7v7 programs with navy and gold colors that want a classic palette with some edge.",
+        "Matching navy compression shorts carry the gold bolt down the outside of each leg, so the set reads as one design from head to thigh. Everything is fully sublimated on a lightweight performance knit that dries quickly between games. Team name, player names, numbers and logos are printed in the same step, and the gold can be swapped for any accent color.",
+      ],
+      highlights: [
+        "Gold lightning panels on a navy body",
+        "Gold-lined hood and gold-outlined numbers",
+        "Matching compression shorts with side bolts",
+        "Accent color can be changed to any shade",
+      ],
+    },
+    {
+      slug: "black-red-sash-7v7-set",
+      name: "Black & Red Sash 7v7 Set",
+      detail: "Black hooded jersey with a diagonal red sash.",
+      metaDescription:
+        "Custom Black & Red Sash 7v7 Set: black sleeveless hooded jersey with a bold diagonal red sash, plus matching compression shorts. Fully sublimated, MOQ 10 sets.",
+      description: [
+        "The Black & Red Sash 7v7 Set cuts a wide red sash diagonally across a black sleeveless hooded jersey, from the shoulder down to the opposite hip. A red hood lining and white numbers complete the front. The sash gives the jersey a sense of movement even when players are standing still, which makes it a favorite for tournament team photos.",
+        "The sash continues across the matching black compression shorts, so the line flows through the whole uniform when a player is on the move. Both pieces are sublimated on a quick-dry performance knit, so nothing cracks or peels after a season of washing. Team name, player names and numbers are included, and the red can be swapped for any team color.",
+      ],
+      highlights: [
+        "Diagonal red sash across a black body",
+        "Red hood lining and white numbers",
+        "Sash continues onto the compression shorts",
+        "Sash color can match any team palette",
+      ],
+    },
+    {
+      slug: "black-volt-7v7-set",
+      name: "Black & Volt 7v7 Set",
+      detail: "Black hooded jersey with volt green side stripes.",
+      metaDescription:
+        "Custom Black & Volt 7v7 Set: black sleeveless hooded jersey with volt green side stripes and hood lining, plus matching compression shorts. MOQ 10 sets.",
+      description: [
+        "The Black & Volt 7v7 Set pairs a black sleeveless hooded jersey with bright volt green stripes down each side and a volt hood lining. Volt numbers and team name pop against the black body, so the jersey is easy to spot across a crowded tournament complex. It suits 7v7 teams that want a loud, modern look that stands out on any field.",
+        "Matching black compression shorts carry the volt stripe down the outside of each leg and a volt number on the thigh. Both pieces are fully sublimated on a lightweight performance knit, so the bright green stays vivid wash after wash. Player names, numbers and logos are printed at the same time, and the volt can be changed to any accent color.",
+      ],
+      highlights: [
+        "Volt green side stripes on a black body",
+        "Volt hood lining, numbers and team name",
+        "Matching compression shorts with volt stripes",
+        "Bright colors stay vivid after washing",
+      ],
+    },
+    {
+      slug: "green-gold-stripe-7v7-set",
+      name: "Green & Gold Stripe 7v7 Set",
+      detail: "Green hooded jersey with a center gold stripe.",
+      metaDescription:
+        "Custom Green & Gold Stripe 7v7 Set: green sleeveless hooded jersey with a center gold stripe and gold hood lining, plus matching compression shorts. MOQ 10.",
+      description: [
+        "The Green & Gold Stripe 7v7 Set runs a single gold stripe straight down the center of a green sleeveless hooded jersey, front and back. White numbers sit over the stripe, and the hood is lined in gold. The design has a traditional, collegiate feel that works well for school-based 7v7 programs and clubs with green and gold colors.",
+        "Matching green compression shorts carry a gold stripe down each side, tying the set together without repeating the center stripe. Both pieces are fully sublimated on a quick-dry performance knit, so the stripe stays perfectly straight and never peels. Team name, player names, numbers and logos are included, and the stripe color can be changed to suit any program.",
+      ],
+      highlights: [
+        "Center gold stripe on a green body",
+        "Gold hood lining and white numbers",
+        "Compression shorts with gold side stripes",
+        "Classic collegiate look for school programs",
+      ],
+    },
+    {
+      slug: "maroon-silver-angle-7v7-set",
+      name: "Maroon & Silver Angle 7v7 Set",
+      detail: "Maroon hooded jersey with angled silver side panels.",
+      metaDescription:
+        "Custom Maroon & Silver Angle 7v7 Set: maroon sleeveless hooded jersey with angled silver and white side panels, plus matching compression shorts. MOQ 10 sets.",
+      description: [
+        "The Maroon & Silver Angle 7v7 Set breaks up a maroon sleeveless hooded jersey with sharp silver and white angles that climb each side from the hem. The hood is lined in grey, and white numbers sit cleanly on the maroon chest. It is a bold choice for 7v7 teams with maroon colors that want something more aggressive than plain side panels.",
+        "Matching maroon compression shorts repeat the silver angles across the front of the legs, so the pattern carries through the whole uniform. Both pieces are fully sublimated on a lightweight performance knit that keeps players cool through long tournament days. Team name, player names, numbers and logos are printed in the same step, and the angles can use any two accent colors.",
+      ],
+      highlights: [
+        "Angled silver and white side panels",
+        "Grey hood lining on a maroon body",
+        "Angles repeat on the compression shorts",
+        "Accent colors can be changed to suit your team",
+      ],
+    },
+    {
+      slug: "orange-navy-7v7-set",
+      name: "Orange & Navy 7v7 Set",
+      detail: "Orange hooded jersey with navy side panels.",
+      metaDescription:
+        "Custom Orange & Navy 7v7 Set: orange sleeveless hooded jersey with navy side panels and hood lining, plus matching compression shorts. Sublimated, MOQ 10 sets.",
+      description: [
+        "The Orange & Navy 7v7 Set uses a bright orange sleeveless hooded jersey with clean navy panels down both sides and a navy hood lining. White numbers outlined in navy keep the front simple and readable. It is a straightforward, high-visibility design for 7v7 teams with orange and navy colors that prefer a clean look over busy graphics.",
+        "Matching orange compression shorts carry the navy side panels down each leg, with a small number on the thigh. Both pieces are fully sublimated on a quick-dry performance knit, so the orange stays bright and nothing cracks after washing. Team name, player names and numbers are included, and both colors can be changed to match any program.",
+      ],
+      highlights: [
+        "Navy side panels on a bright orange body",
+        "Navy hood lining and outlined numbers",
+        "Matching compression shorts with navy panels",
+        "Clean design that is easy to read on the field",
+      ],
+    },
+    {
+      slug: "purple-gold-fade-7v7-set",
+      name: "Purple & Gold Fade 7v7 Set",
+      detail: "Purple hooded jersey fading to black in halftone.",
+      metaDescription:
+        "Custom Purple & Gold Fade 7v7 Set: purple sleeveless hooded jersey fading to black in halftone dots, with gold numbers and matching shorts. MOQ 10 sets.",
+      description: [
+        "The Purple & Gold Fade 7v7 Set starts with a rich purple chest and fades to black toward the hem through a halftone dot pattern. Gold numbers and a gold hood lining stand out against the purple, giving the jersey a premium feel. It suits 7v7 teams with purple and gold colors that want movement in the design without heavy graphics.",
+        "The matching compression shorts continue the fade, with gold halftone dots rising from the hem. A gradient like this is only possible with sublimation, which also means the colors never crack or fade in the wash. Team name, player names, numbers and logos are printed at the same time, and the fade can use any two team colors.",
+      ],
+      highlights: [
+        "Purple to black halftone fade",
+        "Gold numbers and gold hood lining",
+        "Fade continues onto the compression shorts",
+        "Gradient can use any two team colors",
+      ],
+    },
+    {
+      slug: "royal-chevron-7v7-set",
+      name: "Royal Chevron 7v7 Set",
+      detail: "Royal blue hooded jersey with white chevrons.",
+      metaDescription:
+        "Custom Royal Chevron 7v7 Set: royal blue sleeveless hooded jersey with white and grey chevrons at the hem, plus matching compression shorts. MOQ 10 sets.",
+      description: [
+        "The Royal Chevron 7v7 Set stacks white and grey chevrons across the lower body of a royal blue sleeveless hooded jersey, pointing down toward the hem. The hood is lined in grey, and white numbers sit cleanly above the chevrons. It is a sharp, athletic design for 7v7 teams with royal blue colors that want a pattern with a classic football feel.",
+        "Matching royal compression shorts repeat the chevrons across the legs, so the pattern lines up when players are standing together. Both pieces are fully sublimated on a lightweight performance knit that dries quickly in summer heat. Team name, player names, numbers and logos are included, and the chevrons can be printed in any two accent colors.",
+      ],
+      highlights: [
+        "White and grey chevrons on royal blue",
+        "Grey hood lining and white numbers",
+        "Chevrons repeat on the compression shorts",
+        "Chevron colors can match any team",
+      ],
+    },
+    {
+      slug: "sky-blue-navy-7v7-set",
+      name: "Sky Blue & Navy 7v7 Set",
+      detail: "Sky blue hooded jersey with navy side panels.",
+      metaDescription:
+        "Custom Sky Blue & Navy 7v7 Set: sky blue sleeveless hooded jersey with navy side panels and hood lining, plus matching compression shorts. MOQ 10 sets.",
+      description: [
+        "The Sky Blue & Navy 7v7 Set pairs a light sky blue sleeveless hooded jersey with navy panels down both sides and a navy hood lining. Navy numbers stand out clearly against the lighter body. The cool color scheme makes it a popular away or summer jersey, and a good fit for 7v7 programs with light blue colors.",
+        "Matching sky blue compression shorts carry navy panels down the outside of each leg, with a navy number on the thigh. Both pieces are fully sublimated on a quick-dry performance knit, so the light color stays clean and bright. Team name, player names, numbers and logos are printed in the same step, and the panel color can be changed.",
+      ],
+      highlights: [
+        "Navy side panels on a sky blue body",
+        "Navy hood lining and navy numbers",
+        "Matching compression shorts with navy panels",
+        "Light colorway for summer or away games",
+      ],
+    },
+    {
+      slug: "white-red-brushstroke-7v7-set",
+      name: "White & Red Brushstroke 7v7 Set",
+      detail: "White hooded jersey with red brushstroke graphics.",
+      metaDescription:
+        "Custom White & Red Brushstroke 7v7 Set: white sleeveless hooded jersey with sweeping red brushstroke graphics, plus matching compression shorts. MOQ 10 sets.",
+      description: [
+        "The White & Red Brushstroke 7v7 Set sweeps a bold red brushstroke diagonally across the lower half of a white sleeveless hooded jersey. Navy numbers and team name sit on the clean white chest, and the hood is lined in red. The painted texture gives the jersey an energetic, hand-made look that stands out from standard stripes and panels.",
+        "Matching white compression shorts carry the red brushstroke across the legs, so the graphic flows through the whole uniform. Both pieces are fully sublimated on a lightweight performance knit, so the texture is dyed in and never peels. Team name, player names, numbers and logos are included, and the brushstroke can be printed in any team color.",
+      ],
+      highlights: [
+        "Red brushstroke graphic on a white body",
+        "Red hood lining and navy numbers",
+        "Brushstroke continues onto the shorts",
+        "Graphic color can match any team",
+      ],
+    },
+  ],
+  "lacrosse-uniforms": [
+    {
+      slug: "royal-chevron-lacrosse-uniform",
+      name: "Royal Chevron Lacrosse Uniform",
+      detail: "Royal blue jersey and shorts with white chevrons.",
+      metaDescription:
+        "Custom Royal Chevron Lacrosse Uniform: royal blue sleeveless jersey with white and grey chevrons, plus matching shorts. Fully sublimated, MOQ 10 sets.",
+      description: [
+        "The Royal Chevron Lacrosse Uniform stacks white and grey chevrons across the lower body of a royal blue sleeveless jersey. A grey V-neck collar and white numbers keep the chest clean and easy for officials to read. It is a sharp, athletic design for clubs and schools with royal blue colors that want a pattern with a traditional feel.",
+        "Matching royal shorts repeat the chevrons across the legs, so the pattern lines up from jersey to hem. The jersey is cut loose to sit over shoulder pads and leave the arms free for stick work. Everything is fully sublimated, so names, numbers and logos never crack or peel, and the chevrons can be printed in any accent colors.",
+      ],
+      highlights: [
+        "White and grey chevrons on royal blue",
+        "Grey V-neck collar and white numbers",
+        "Chevrons repeat on the matching shorts",
+        "Loose cut sits over shoulder pads",
+      ],
+    },
+    {
+      slug: "black-lime-lacrosse-uniform",
+      name: "Black & Lime Lacrosse Uniform",
+      detail: "Black jersey and shorts with lime side panels.",
+      metaDescription:
+        "Custom Black & Lime Lacrosse Uniform: black sleeveless jersey with lime green side panels and numbers, plus matching shorts. Fully sublimated, MOQ 10 sets.",
+      description: [
+        "The Black & Lime Lacrosse Uniform pairs a black sleeveless jersey with bright lime green panels down each side. Lime numbers and team name pop against the black body, and a white V-neck collar frames the front. It is a loud, modern look for lacrosse teams that want to be easy to spot on a crowded tournament field.",
+        "Matching black shorts carry wide lime panels down the outside of each leg, with a lime number on the front. The jersey is cut loose to sit over pads and leave the arms free. Everything is fully sublimated on a breathable knit, so the bright green stays vivid after washing, and the lime can be changed to any accent color.",
+      ],
+      highlights: [
+        "Lime green side panels on a black body",
+        "Lime numbers and white V-neck collar",
+        "Matching shorts with wide lime panels",
+        "Accent color can be changed to any shade",
+      ],
+    },
+    {
+      slug: "black-red-sash-lacrosse-uniform",
+      name: "Black & Red Sash Lacrosse Uniform",
+      detail: "Black jersey with a diagonal red sash.",
+      metaDescription:
+        "Custom Black & Red Sash Lacrosse Uniform: black sleeveless jersey with a diagonal red sash and white numbers, plus matching shorts. Sublimated, MOQ 10 sets.",
+      description: [
+        "The Black & Red Sash Lacrosse Uniform cuts a wide red sash diagonally across a black sleeveless jersey, from the shoulder to the opposite hip. White numbers sit across the sash, and a white V-neck collar finishes the front. The sash gives the jersey a sense of movement that suits a fast sport, and it looks strong in team photos.",
+        "Matching black shorts carry the red sash across one leg with a white hem, so the line continues through the uniform. The jersey has a loose sleeveless cut that sits over shoulder pads. Both pieces are fully sublimated on a breathable knit, so nothing cracks or peels, and the sash can be printed in any team color.",
+      ],
+      highlights: [
+        "Diagonal red sash across a black body",
+        "White numbers and white V-neck collar",
+        "Sash continues onto the matching shorts",
+        "Sash color can match any team palette",
+      ],
+    },
+    {
+      slug: "green-gold-stripe-lacrosse-uniform",
+      name: "Green & Gold Stripe Lacrosse Uniform",
+      detail: "Green jersey with a center gold stripe.",
+      metaDescription:
+        "Custom Green & Gold Stripe Lacrosse Uniform: green sleeveless jersey with a center gold stripe and white numbers, plus matching shorts. Sublimated, MOQ 10 sets.",
+      description: [
+        "The Green & Gold Stripe Lacrosse Uniform runs a single gold stripe straight down the center of a green sleeveless jersey, front and back. White numbers sit over the stripe, and a white V-neck collar keeps the look crisp. It has a traditional, collegiate feel that works well for school and club lacrosse programs with green and gold colors.",
+        "Matching green shorts carry a gold stripe down each side with a white hem. The jersey is cut loose to sit over pads and leave the arms free for stick work. Everything is fully sublimated, so the stripe stays straight and never peels after a season of washing. The stripe color can be changed to suit any program.",
+      ],
+      highlights: [
+        "Center gold stripe on a green body",
+        "White numbers and white V-neck collar",
+        "Matching shorts with gold side stripes",
+        "Classic collegiate look for school programs",
+      ],
+    },
+    {
+      slug: "maroon-geometric-lacrosse-uniform",
+      name: "Maroon Geometric Lacrosse Uniform",
+      detail: "Maroon jersey with grey geometric side panels.",
+      metaDescription:
+        "Custom Maroon Geometric Lacrosse Uniform: maroon sleeveless jersey with grey and white geometric side panels, plus matching shorts. Sublimated, MOQ 10 sets.",
+      description: [
+        "The Maroon Geometric Lacrosse Uniform breaks up the sides of a maroon sleeveless jersey with a pattern of grey and white triangles. The center of the chest stays clear for white numbers and the team name, so the graphics frame the player without hiding the print. It is a modern design for lacrosse teams with maroon colors.",
+        "Matching maroon shorts repeat the geometric pattern down the outside of each leg. The jersey is cut loose to sit over shoulder pads and leave the arms free. Because the triangles are sublimated, the pattern wraps across seams with no extra cost and never cracks. The geometric panels can be printed in any two accent colors.",
+      ],
+      highlights: [
+        "Grey and white geometric side panels",
+        "Clear chest area for name and number",
+        "Pattern repeats on the matching shorts",
+        "Accent colors can be changed to suit your team",
+      ],
+    },
+    {
+      slug: "navy-gold-bolt-lacrosse-uniform",
+      name: "Navy & Gold Bolt Lacrosse Uniform",
+      detail: "Navy jersey with gold lightning side panels.",
+      metaDescription:
+        "Custom Navy & Gold Bolt Lacrosse Uniform: navy sleeveless jersey with gold lightning side panels and white numbers, plus matching shorts. MOQ 10 sets.",
+      description: [
+        "The Navy & Gold Bolt Lacrosse Uniform runs jagged gold lightning panels down both sides of a navy sleeveless jersey. White numbers outlined in gold and a white V-neck collar keep the front easy to read from the sideline. It is a strong primary jersey for lacrosse programs with navy and gold colors that want a classic palette with some edge.",
+        "Matching navy shorts carry the gold bolt down the outside of each leg, so the set reads as one design. The jersey has a loose sleeveless cut that sits over shoulder pads and leaves the arms free. Everything is fully sublimated on a breathable knit, and the gold can be swapped for any accent color.",
+      ],
+      highlights: [
+        "Gold lightning panels on a navy body",
+        "Gold-outlined numbers and white V-neck",
+        "Matching shorts with gold side bolts",
+        "Accent color can be changed to any shade",
+      ],
+    },
+    {
+      slug: "orange-navy-stripe-lacrosse-uniform",
+      name: "Orange & Navy Stripe Lacrosse Uniform",
+      detail: "Orange jersey with navy chest and hem stripes.",
+      metaDescription:
+        "Custom Orange & Navy Stripe Lacrosse Uniform: orange sleeveless jersey with navy chest band and hem stripes, plus matching striped shorts. MOQ 10 sets.",
+      description: [
+        "The Orange & Navy Stripe Lacrosse Uniform puts a navy band across the chest of a bright orange sleeveless jersey, with the team name printed inside it. Navy and white stripes repeat at the hem, and large white numbers sit between them. The banded layout has a retro feel that stands out from modern side-panel designs.",
+        "Matching orange shorts carry the same navy and white stripes at the hem, so the set ties together cleanly. The jersey is cut loose to sit over shoulder pads and leave the arms free for stick work. Everything is fully sublimated, so the stripes never peel, and the orange and navy can be changed to any two team colors.",
+      ],
+      highlights: [
+        "Navy chest band with the team name inside",
+        "Navy and white hem stripes",
+        "Matching shorts with striped hems",
+        "Retro look in any two team colors",
+      ],
+    },
+    {
+      slug: "purple-gold-fade-lacrosse-uniform",
+      name: "Purple & Gold Fade Lacrosse Uniform",
+      detail: "Purple jersey fading to black in halftone.",
+      metaDescription:
+        "Custom Purple & Gold Fade Lacrosse Uniform: purple sleeveless jersey fading to black in gold halftone dots, with matching shorts. Sublimated, MOQ 10 sets.",
+      description: [
+        "The Purple & Gold Fade Lacrosse Uniform starts with a rich purple chest and fades to black toward the hem through a gold halftone dot pattern. Gold numbers and a black V-neck collar complete the front. It suits lacrosse teams with purple and gold colors that want movement in the design without busy graphics.",
+        "The matching shorts continue the fade, with gold dots rising from a black hem. A gradient like this is only possible with sublimation, which also means the colors never crack or fade in the wash. The jersey is cut loose to sit over shoulder pads, and the fade can use any two team colors.",
+      ],
+      highlights: [
+        "Purple to black halftone fade",
+        "Gold numbers and black V-neck collar",
+        "Fade continues onto the matching shorts",
+        "Gradient can use any two team colors",
+      ],
+    },
+    {
+      slug: "sky-blue-navy-lacrosse-uniform",
+      name: "Sky Blue & Navy Lacrosse Uniform",
+      detail: "Sky blue jersey with navy side trim.",
+      metaDescription:
+        "Custom Sky Blue & Navy Lacrosse Uniform: sky blue sleeveless jersey with navy side trim and navy numbers, plus matching shorts. Fully sublimated, MOQ 10 sets.",
+      description: [
+        "The Sky Blue & Navy Lacrosse Uniform pairs a light sky blue sleeveless jersey with slim navy trim down each side and a white V-neck collar. Navy numbers outlined in white stand out clearly against the lighter body. The cool color scheme makes it a popular away jersey, and a natural fit for programs with light blue colors.",
+        "Matching sky blue shorts carry navy and white trim down the sides with a white hem. The jersey has a loose sleeveless cut that sits over shoulder pads and leaves the arms free for stick work. Everything is fully sublimated on a breathable knit, so the light color stays clean, and the trim color can be changed.",
+      ],
+      highlights: [
+        "Navy side trim on a sky blue body",
+        "Navy numbers and white V-neck collar",
+        "Matching shorts with navy and white trim",
+        "Light colorway for away games",
+      ],
+    },
+    {
+      slug: "white-navy-red-lacrosse-uniform",
+      name: "White, Navy & Red Lacrosse Uniform",
+      detail: "White jersey with navy and red side panels.",
+      metaDescription:
+        "Custom White, Navy & Red Lacrosse Uniform: white textured sleeveless jersey with navy and red side panels, plus matching shorts. Sublimated, MOQ 10 sets.",
+      description: [
+        "The White, Navy & Red Lacrosse Uniform uses a white sleeveless jersey with a subtle tonal hexagon texture, framed by navy and red panels down each side. Navy numbers outlined in red and a navy V-neck collar give it a classic American look. It is a natural away jersey for programs with red, white and blue colors.",
+        "Matching white shorts carry the navy and red side panels with a navy hem. The jersey is cut loose to sit over shoulder pads and leave the arms free. Everything is fully sublimated, so the texture and panels are dyed into the fabric and never peel. Any of the three colors can be changed to suit your team.",
+      ],
+      highlights: [
+        "Tonal hexagon texture on a white body",
+        "Navy and red side panels",
+        "Navy numbers outlined in red",
+        "Matching shorts with navy hem",
+      ],
+    },
+  ],
+  "cricket-uniforms": [
+    {
+      slug: "green-gold-chevron-cricket-kit",
+      name: "Green & Gold Chevron Cricket Kit",
+      detail: "Green shirt and trousers with gold chevrons.",
+      metaDescription:
+        "Custom Green & Gold Chevron Cricket Kit: green polo shirt with gold and white chevrons, plus matching trousers with chevrons at the ankle. MOQ 10 kits.",
+      description: [
+        "The Green & Gold Chevron Cricket Kit stacks gold and white chevrons across the lower half of a green polo-collar shirt. A white collar and white numbers on the back keep the design clean, with plenty of room on the chest for a club crest and sponsor. It is a classic look for clubs and leagues with green and gold colors.",
+        "Matching green trousers repeat the chevrons just above the ankle, so the kit reads as one design from collar to cuff. The shirt is sublimated on a breathable micro-mesh, and the trousers have a drawcord waist with room to move for bowling and fielding. Names, numbers and sponsor logos are printed in the same step.",
+      ],
+      highlights: [
+        "Gold and white chevrons on a green shirt",
+        "White polo collar and white back numbers",
+        "Matching trousers with chevrons at the ankle",
+        "Room on the chest for crest and sponsor",
+      ],
+    },
+    {
+      slug: "navy-gold-yoke-cricket-kit",
+      name: "Navy & Gold Yoke Cricket Kit",
+      detail: "Navy shirt with a gold shoulder yoke.",
+      metaDescription:
+        "Custom Navy & Gold Yoke Cricket Kit: navy polo shirt with a gold shoulder yoke and white collar, plus matching trousers with gold side stripes. MOQ 10 kits.",
+      description: [
+        "The Navy & Gold Yoke Cricket Kit uses a navy polo-collar shirt with a gold yoke across the shoulders and a white collar and cuffs. White numbers on the back stand out clearly against the navy. It is a smart, traditional design for clubs and schools with navy and gold colors, and it looks just as good at a presentation as on the field.",
+        "Matching navy trousers carry a gold stripe down each side, with a drawcord waist and a relaxed fit for bowling and fielding. The shirt is sublimated on a breathable micro-mesh, so the yoke sits flat without extra seams. Club crest, sponsor logos, names and numbers are printed in the same step, and the gold can be changed to any color.",
+      ],
+      highlights: [
+        "Gold shoulder yoke on a navy shirt",
+        "White polo collar and cuffs",
+        "Matching trousers with gold side stripes",
+        "Flat printed yoke with no extra seams",
+      ],
+    },
+    {
+      slug: "black-lime-brushstroke-cricket-kit",
+      name: "Black & Lime Brushstroke Cricket Kit",
+      detail: "Black shirt with lime brushstroke graphics.",
+      metaDescription:
+        "Custom Black & Lime Brushstroke Cricket Kit: black polo shirt with bright lime brushstroke graphics, plus matching trousers. Fully sublimated, MOQ 10 kits.",
+      description: [
+        "The Black & Lime Brushstroke Cricket Kit sweeps bright lime brushstrokes diagonally across the lower half of a black polo-collar shirt. Lime team name and numbers stand out against the black, and a white collar adds contrast at the neck. It is a bold, modern design that suits T20 sides and franchise-style leagues.",
+        "Matching black trousers carry the lime brushstroke down one leg, so the graphic flows through the whole kit. The shirt is sublimated on a breathable micro-mesh, so the texture is dyed in and never cracks. The trousers have a drawcord waist and room to move. Sponsor logos, names and numbers are printed in the same step.",
+      ],
+      highlights: [
+        "Lime brushstroke graphics on black",
+        "Lime team name and numbers",
+        "Brushstroke continues down the trousers",
+        "Bold look for T20 and franchise leagues",
+      ],
+    },
+    {
+      slug: "black-red-sash-cricket-kit",
+      name: "Black & Red Sash Cricket Kit",
+      detail: "Black shirt with a diagonal red sash.",
+      metaDescription:
+        "Custom Black & Red Sash Cricket Kit: black polo shirt with a bold diagonal red sash and white collar, plus matching trousers. Fully sublimated, MOQ 10 kits.",
+      description: [
+        "The Black & Red Sash Cricket Kit cuts a wide red sash diagonally across a black polo-collar shirt, from the shoulder to the opposite hip. The team name sits across the sash, and a white collar and cuffs finish the front. It is a striking design for T20 sides and clubs with black and red colors.",
+        "Matching black trousers repeat the red sash across one leg, so the line continues through the kit. The shirt is sublimated on a breathable micro-mesh, and the trousers have a drawcord waist with room for bowling and fielding. Sponsor logos, names and numbers are printed in the same step, and the sash can be printed in any team color.",
+      ],
+      highlights: [
+        "Diagonal red sash across a black shirt",
+        "White polo collar and cuffs",
+        "Sash continues onto the trousers",
+        "Sash color can match any team palette",
+      ],
+    },
+    {
+      slug: "classic-whites-cricket-kit",
+      name: "Classic Whites Cricket Kit",
+      detail: "White shirt and trousers with navy and red trim.",
+      metaDescription:
+        "Custom Classic Whites Cricket Kit: white polo shirt with navy collar and red piping, plus white trousers with red side piping. For longer formats, MOQ 10 kits.",
+      description: [
+        "The Classic Whites Cricket Kit is made for longer formats and traditional club cricket. The white polo-collar shirt has a navy collar and cuffs, with fine red piping along the shoulders and sides. Navy numbers on the back are outlined in red. It respects the look of cricket whites while still showing club colors.",
+        "Matching white trousers carry a thin red piping stripe down each side, with a drawcord waist and a relaxed fit for long days in the field. The shirt is made on a breathable micro-mesh that stays cool in hot weather. The piping and collar colors can be changed, and a club crest can be embroidered on the chest.",
+      ],
+      highlights: [
+        "Traditional whites for longer formats",
+        "Navy collar and fine red piping",
+        "White trousers with red side piping",
+        "Embroidered club crest available",
+      ],
+    },
+    {
+      slug: "maroon-geometric-cricket-kit",
+      name: "Maroon Geometric Cricket Kit",
+      detail: "Maroon shirt with grey geometric side panels.",
+      metaDescription:
+        "Custom Maroon Geometric Cricket Kit: maroon polo shirt with grey and white geometric side panels, plus matching trousers. Fully sublimated, MOQ 10 kits.",
+      description: [
+        "The Maroon Geometric Cricket Kit breaks up the sides of a maroon polo-collar shirt with a pattern of grey and white triangles. The center of the chest stays clear for the team name and sponsor, and a white collar adds contrast at the neck. It is a modern design for clubs with maroon colors.",
+        "Matching maroon trousers repeat the geometric pattern down the outside of each leg. Because the triangles are sublimated, the pattern wraps across seams with no extra cost and never cracks. The trousers have a drawcord waist and room to move. Sponsor logos, names and numbers are printed in the same step.",
+      ],
+      highlights: [
+        "Grey and white geometric side panels",
+        "Clear chest area for name and sponsor",
+        "Pattern repeats down the trousers",
+        "Accent colors can be changed to suit your club",
+      ],
+    },
+    {
+      slug: "orange-navy-cricket-kit",
+      name: "Orange & Navy Cricket Kit",
+      detail: "Orange shirt with curved navy side panels.",
+      metaDescription:
+        "Custom Orange & Navy Cricket Kit: orange polo shirt with curved navy side panels and white collar, plus matching trousers with navy stripes. MOQ 10 kits.",
+      description: [
+        "The Orange & Navy Cricket Kit pairs a bright orange polo-collar shirt with curved navy panels that sweep up each side. A white collar and cuffs and white numbers on the back keep the design crisp. The high-visibility orange is a strong choice for T20 sides and clubs with orange and navy colors.",
+        "Matching orange trousers carry a navy stripe down each side, with a drawcord waist and room to move for bowling and fielding. The shirt is sublimated on a breathable micro-mesh, so the orange stays bright wash after wash. Sponsor logos, names and numbers are printed in the same step, and both colors can be changed.",
+      ],
+      highlights: [
+        "Curved navy panels on an orange shirt",
+        "White polo collar and cuffs",
+        "Matching trousers with navy stripes",
+        "High-visibility color for T20 cricket",
+      ],
+    },
+    {
+      slug: "purple-fade-cricket-kit",
+      name: "Purple Fade Cricket Kit",
+      detail: "Purple shirt fading to black in halftone.",
+      metaDescription:
+        "Custom Purple Fade Cricket Kit: purple polo shirt fading to black in gold halftone dots, with gold numbers and matching purple trousers. MOQ 10 kits.",
+      description: [
+        "The Purple Fade Cricket Kit starts with a rich purple chest and fades to black toward the hem through a gold halftone dot pattern. A black collar and gold numbers on the back complete the shirt. It is a premium look for T20 sides and clubs with purple and gold colors.",
+        "Matching purple trousers have a drawcord waist and a relaxed fit for bowling and fielding, so the shirt carries the pattern on its own. A gradient like this is only possible with sublimation, which also means the colors never crack or fade. Sponsor logos, names and numbers are printed in the same step, and the fade can use any two colors.",
+      ],
+      highlights: [
+        "Purple to black halftone fade",
+        "Black collar and gold numbers",
+        "Matching purple trousers",
+        "Gradient can use any two team colors",
+      ],
+    },
+    {
+      slug: "royal-white-raglan-cricket-kit",
+      name: "Royal & White Raglan Cricket Kit",
+      detail: "Royal blue shirt with white raglan sleeves.",
+      metaDescription:
+        "Custom Royal & White Raglan Cricket Kit: royal blue polo shirt with white raglan sleeves and grey collar, plus matching royal trousers. MOQ 10 kits.",
+      description: [
+        "The Royal & White Raglan Cricket Kit uses a royal blue polo-collar shirt with white raglan sleeves and a grey collar. White numbers on the back stand out clearly against the blue. The raglan cut gives the shoulders more freedom for bowling and throwing, and the clean two-color layout suits clubs with royal blue and white colors.",
+        "Matching royal trousers carry a thin white stripe down each side, with a drawcord waist and room to move. The shirt is sublimated on a breathable micro-mesh that stays cool through long innings. Sponsor logos, names and numbers are printed in the same step, and the sleeve color can be changed to any team color.",
+      ],
+      highlights: [
+        "White raglan sleeves on a royal blue shirt",
+        "Grey polo collar and white numbers",
+        "Matching trousers with white side stripes",
+        "Raglan cut for freedom when bowling",
+      ],
+    },
+    {
+      slug: "sky-blue-navy-cricket-kit",
+      name: "Sky Blue & Navy Cricket Kit",
+      detail: "Sky blue shirt with navy sleeves.",
+      metaDescription:
+        "Custom Sky Blue & Navy Cricket Kit: sky blue polo shirt with navy sleeves and white collar, plus matching sky blue trousers. Fully sublimated, MOQ 10 kits.",
+      description: [
+        "The Sky Blue & Navy Cricket Kit pairs a light sky blue polo-collar shirt with navy sleeves and a white collar. Navy numbers on the back and an arched team name across the chest give it a classic, one-day cricket look. It is a natural fit for clubs and leagues with light blue colors.",
+        "Matching sky blue trousers have a drawcord waist and a relaxed fit for bowling and fielding. The shirt is sublimated on a breathable micro-mesh, so the light color stays clean and bright. Sponsor logos, names and numbers are printed in the same step, and the sleeve color can be changed to suit your club.",
+      ],
+      highlights: [
+        "Navy sleeves on a sky blue shirt",
+        "White polo collar and navy numbers",
+        "Matching sky blue trousers",
+        "Classic one-day cricket look",
+      ],
+    },
+  ],
   "team-warm-ups-tracksuits": [
     {
       slug: "white-red-brushstroke-tracksuit",
